@@ -1,0 +1,27 @@
+{
+  "version": 4,
+  "assets": "https://yissok.github.io/testproj-dist/releases/55219d72b56b15734482cd27064cccb3e9a12dfb-52939563800-1",
+  "app": "testproj",
+  "global": "__sveltekit_mw4cdw",
+  "start": "_app/immutable/entry/start.CSPoI_Xc.js",
+  "appEntry": "_app/immutable/entry/app.CkwU-0bG.js",
+  "styles": [],
+  "scripts": [],
+  "preloads": [
+    "https://yissok.github.io/testproj-dist/releases/55219d72b56b15734482cd27064cccb3e9a12dfb-52939563800-1/_app/immutable/entry/start.CSPoI_Xc.js",
+    "https://yissok.github.io/testproj-dist/releases/55219d72b56b15734482cd27064cccb3e9a12dfb-52939563800-1/_app/immutable/chunks/BCwG1u3G.js",
+    "https://yissok.github.io/testproj-dist/releases/55219d72b56b15734482cd27064cccb3e9a12dfb-52939563800-1/_app/immutable/chunks/D2ya2zDh.js",
+    "https://yissok.github.io/testproj-dist/releases/55219d72b56b15734482cd27064cccb3e9a12dfb-52939563800-1/_app/immutable/chunks/DH-thBon.js",
+    "https://yissok.github.io/testproj-dist/releases/55219d72b56b15734482cd27064cccb3e9a12dfb-52939563800-1/_app/immutable/entry/app.CkwU-0bG.js",
+    "https://yissok.github.io/testproj-dist/releases/55219d72b56b15734482cd27064cccb3e9a12dfb-52939563800-1/_app/immutable/chunks/BQC-EtfU.js",
+    "https://yissok.github.io/testproj-dist/releases/55219d72b56b15734482cd27064cccb3e9a12dfb-52939563800-1/_app/immutable/chunks/B3BST_ia.js",
+    "https://yissok.github.io/testproj-dist/releases/55219d72b56b15734482cd27064cccb3e9a12dfb-52939563800-1/_app/immutable/chunks/D5jksCFP.js",
+    "https://yissok.github.io/testproj-dist/releases/55219d72b56b15734482cd27064cccb3e9a12dfb-52939563800-1/_app/immutable/chunks/WwEcW7S3.js",
+    "https://yissok.github.io/testproj-dist/releases/55219d72b56b15734482cd27064cccb3e9a12dfb-52939563800-1/_app/immutable/nodes/0.CcOKLmPX.js"
+  ],
+  "social": {
+    "title": "Testproj",
+    "description": "An interactive website created with Project Factory."
+  },
+  "viewport": "width=device-width, initial-scale=1"
+}
